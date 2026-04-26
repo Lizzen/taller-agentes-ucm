@@ -1,0 +1,13 @@
+langchain-openai
+langchain-community
+tiktoken
+python-dotenv
+langchain-chroma
+langchain-text-splitters
+pypdf
+langgraph
+streamlit
+fpdf2
+googlesearch-python
+duckduckgo-search
+ddgs
